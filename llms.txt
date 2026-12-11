@@ -1,0 +1,16 @@
+# Focus Media · 分众传媒
+
+> This GitHub Pages account hosts the Focus Media website preview and other projects. The links below describe the Focus Media preview.
+
+## Company and markets
+
+- [Global edition](https://icanyu-star.github.io/ask-focusmedia/weixin/global-preview-obsidian-gold/): English-language overview of the group's elevator advertising network.
+- [中国官网预览](https://icanyu-star.github.io/ask-focusmedia/weixin/global-preview-obsidian-gold/v2/): 分众传媒中国业务、媒体产品和品牌案例。
+- [Market directory](https://icanyu-star.github.io/ask-focusmedia/weixin/global-preview-obsidian-gold/en/v2/network/): Market coverage, availability and local teams.
+
+## Questions and sources
+
+- [International campaign questions](https://icanyu-star.github.io/ask-focusmedia/weixin/global-preview-obsidian-gold/en/v2/#global-faq): Market selection, advertising formats, measurement and enquiries.
+- [品牌营销常见问题](https://icanyu-star.github.io/ask-focusmedia/weixin/global-preview-obsidian-gold/v2/#faq): 50 个中文问答及研究来源。
+- [Bilingual site guide](https://icanyu-star.github.io/ask-focusmedia/weixin/global-preview-obsidian-gold/llms.txt): Site sections, investor disclosures and bilingual resources.
+- [Project sitemap](https://icanyu-star.github.io/ask-focusmedia/sitemap.xml): Index of public project sitemaps.
